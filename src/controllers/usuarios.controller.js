@@ -36,13 +36,19 @@ let usuarios = [
     }
 ];
 
-
 const listar = (req, res) => { res.json([]) }
 
+const buscarPorId = (req, res) => {
+    const id = parseInt(req.params.id)
+
+    if (!tarefa) {
+        return res.status(404).json({ erro: "usuario não encontrada" })
+
+    }
+    res.json(usuarios)
+}
+
+
 export default { listar }
-
-
-
-
 
 
