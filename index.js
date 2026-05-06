@@ -12,4 +12,5 @@ const PORTA = 3000;
 app.listen(PORTA, () => {
     console.log(`API rodando em https://localhost:${PORTA}`);
 
+
 });
